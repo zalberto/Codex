@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello World</title>
+  <style>
+    :root {
+      --bg: linear-gradient(135deg, #f4efe6 0%, #d7e7f5 100%);
+      --text: #1f2933;
+      --card: rgba(255, 255, 255, 0.8);
+      --shadow: rgba(31, 41, 51, 0.12);
+      --accent: #d96c4a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    main {
+      padding: 3rem 3.5rem;
+      border-radius: 24px;
+      background: var(--card);
+      box-shadow: 0 20px 60px var(--shadow);
+      text-align: center;
+      backdrop-filter: blur(10px);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(3rem, 8vw, 5rem);
+      line-height: 0.95;
+      letter-spacing: -0.04em;
+    }
+
+    p {
+      margin: 1rem 0 0;
+      font-size: 1.1rem;
+      color: rgba(31, 41, 51, 0.8);
+    }
+
+    .dot {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Hello <span class="dot">World</span></h1>
+    <p>Your first page is ready.</p>
+  </main>
+</body>
+</html>
